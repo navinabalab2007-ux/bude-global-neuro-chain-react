@@ -14788,5 +14788,13 @@
       "Cognitive Science"
     ],
     "description": "Zero-shot learning (ZSL) is a problem setup in deep learning where, at test time, a learner observes samples from classes which were not observed during training, and needs to predict the class that they belong to. The name is a play on words based on the earlier concept of one-shot learning, in ..."
-  }
+  },
+  {
+  "id": "machine_learning",
+  "label": "Machine Learning",
+  "cluster": "info",
+  "x": 150,
+  "y": -50,
+  "size": 16
+}
 ]
